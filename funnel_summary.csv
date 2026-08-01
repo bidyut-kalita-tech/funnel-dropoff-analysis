@@ -1,0 +1,6 @@
+stage,users,conversion_pct,users_lost
+visited_site,200,100.0,0
+signup_started,200,100.0,0
+details_filled,192,96.0,8
+email_verified,96,50.0,96
+purchase_completed,44,45.8,52
